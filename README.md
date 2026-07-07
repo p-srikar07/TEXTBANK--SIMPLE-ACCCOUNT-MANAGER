@@ -1,6 +1,6 @@
 # TextBank: Console Account Manager
 
-A lightweight, interactive console-based banking application written in C++. It provides a straightforward Command Line Interface (CLI) to manage user accounts, execute financial transactions, and maintain an in-memory account registry. This project serves as an excellent demonstration of procedural programming, structures (`struct`), and array manipulation.
+A lightweight, interactive console-based banking application written in C. It provides a straightforward Command Line Interface (CLI) to manage user accounts, execute financial transactions, and maintain an in-memory account registry. This project serves as an excellent demonstration of procedural programming, structures (`struct`), and array manipulation.
 
 ---
 
