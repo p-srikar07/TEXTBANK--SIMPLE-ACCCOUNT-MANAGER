@@ -17,7 +17,7 @@ A lightweight, interactive console-based banking application written in C. It pr
 
 ## 🛠️ Technical Stack & Concepts
 
-* **Language**: C++ (written using C-style procedural architecture for compatibility)
+* **Language**: C (written using C-style procedural architecture for compatibility)
 * **Data Structures**: `struct` (custom objects to group account metadata together)
 * **Memory Management**: Fixed-size contiguous arrays (`MAX_ACCOUNTS = 100`)
 * **Control Flow**: Continuous interactive loops (`while`), multi-branch `switch-case` statements, and standard array traversal.
